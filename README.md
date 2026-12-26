@@ -10,7 +10,7 @@
 
 **Windows 11 x64** · Microsoft Edge WebView2 Evergreen Runtime · .NET Framework 4.8 or later
 
-Orbit runs in its own window. **You don’t need the Edge browser**, and you can keep Chrome or any other default browser. Windows 11 normally includes both runtimes. If WebView2 is missing, install the [Evergreen Standalone Installer for x64 from Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section) and reopen Orbit.
+Orbit runs in its own window. Windows 11 normally includes both runtimes. If WebView2 is missing, install the [Evergreen Standalone Installer for x64 from Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section) and reopen Orbit.
 
 No Orbit installer or separate Python download is required. The executable is unsigned, so Windows may display a warning. Only run software you trust.
 
