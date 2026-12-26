@@ -8,7 +8,11 @@
 2. Choose **Extract All** and keep the extracted folder together.
 3. Open **Orbit.exe** and choose **Preview with sample workers**.
 
-Tested on Windows 11 x64 with Microsoft Edge. No installer or separate Python download required. The executable is unsigned, so Windows may display a warning. Only run software you trust.
+**Windows 11 x64** · Microsoft Edge WebView2 Evergreen Runtime · .NET Framework 4.8 or later
+
+Orbit runs in its own window. **You don’t need the Edge browser**, and you can keep Chrome or any other default browser. Windows 11 normally includes both runtimes. If WebView2 is missing, install the [Evergreen Standalone Installer for x64 from Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section) and reopen Orbit.
+
+No Orbit installer or separate Python download is required. The executable is unsigned, so Windows may display a warning. Only run software you trust.
 
 ## From the whole team to one desk
 
@@ -29,7 +33,7 @@ Tested on Windows 11 x64 with Microsoft Edge. No installer or separate Python do
 
 ## Connect your own Codex
 
-Preview works without a Codex account. For live activity, choose a permanent location for the folder first. Start a compatible Windows version of Codex, choose **Connect to Codex** in Orbit, then restart Codex. Review the [hook commands](https://learn.chatgpt.com/docs/hooks#review-and-trust-hooks) and verify they point to your copy of Orbit.exe. Open the live office and start a new turn.
+Preview works without a Codex account. Live activity comes from Codex hooks only. Ordinary ChatGPT and Claude conversations do not appear. For live activity, choose a permanent location for the folder first. Start a compatible Windows version of Codex, choose **Connect to Codex** in Orbit, then restart Codex. Review the [hook commands](https://learn.chatgpt.com/docs/hooks#review-and-trust-hooks) and verify they point to your copy of Orbit.exe. Open the live office and start a new turn.
 
 ## Privacy and removal
 
